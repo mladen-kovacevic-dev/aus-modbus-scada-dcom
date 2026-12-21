@@ -1,0 +1,16 @@
+.vs/
+**/bin/
+**/obj/
+Debug/
+Release/
+**/Debug/
+**/Release/
+
+*.user
+*.suo
+*.exe
+*.dll
+*.pdb
+*.exe
+
+.DS_Store
